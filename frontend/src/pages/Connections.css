@@ -1,0 +1,96 @@
+.connections-container {
+  padding: 40px 20px;
+  min-height: calc(100vh - 200px);
+}
+
+.connections-container h2 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #eee;
+}
+
+.tab {
+  padding: 15px 25px;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  color: #666;
+  transition: all 0.3s;
+}
+
+.tab:hover {
+  color: #4CAF50;
+}
+
+.tab.active {
+  color: #4CAF50;
+  border-bottom-color: #4CAF50;
+}
+
+.tab-content {
+  margin-top: 20px;
+}
+
+.connections-list,
+.pending-list,
+.discover-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.connection-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.connection-card h3 {
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.profile-type {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.connection-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .tabs {
+    flex-direction: column;
+    border-bottom: none;
+  }
+  
+  .tab {
+    border-bottom: 2px solid #eee;
+    border-left: 3px solid transparent;
+  }
+  
+  .tab.active {
+    border-left-color: #4CAF50;
+    border-bottom-color: #eee;
+  }
+  
+  .connection-card {
+    flex-direction: column;
+    align-items: start;
+    gap: 15px;
+  }
+}
+

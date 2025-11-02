@@ -1,0 +1,162 @@
+.my-jobs-container {
+  padding: 40px 20px;
+  min-height: calc(100vh - 200px);
+}
+
+.my-jobs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.my-jobs-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.jobs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.job-card {
+  padding: 25px;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.job-header h3 {
+  margin: 0;
+  color: #333;
+}
+
+.job-status {
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.job-status.active {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.job-status.inactive {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.job-description {
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.job-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.detail-tag {
+  background: #f5f5f5;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.skills-section {
+  margin-bottom: 15px;
+}
+
+.skills-section strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  background: #e3f2fd;
+  color: #1976d2;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.applications-info {
+  margin-bottom: 15px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.applications-info strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.applications-breakdown {
+  color: #666;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.job-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.job-date {
+  color: #666;
+  font-size: 14px;
+}
+
+.no-jobs-message {
+  text-align: center;
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .my-jobs-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .job-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .job-actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+

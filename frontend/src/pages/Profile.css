@@ -1,0 +1,126 @@
+.profile-container {
+  padding: 40px 20px;
+  min-height: calc(100vh - 200px);
+}
+
+.profile-container h2 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.profile-card {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.profile-section {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #eee;
+}
+
+.profile-section:last-child {
+  border-bottom: none;
+}
+
+.profile-section h3 {
+  margin-bottom: 20px;
+  color: #4CAF50;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  background: #e3f2fd;
+  color: #1976d2;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.profile-section-divider {
+  margin: 30px 0 20px 0;
+  padding-top: 20px;
+  border-top: 2px solid #eee;
+}
+
+.profile-section-divider h3 {
+  margin-bottom: 10px;
+  color: #4CAF50;
+  font-size: 20px;
+}
+
+.section-description {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.form-help-text {
+  display: block;
+  margin-top: 5px;
+  color: #666;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.form-group small {
+  color: #666;
+  font-size: 13px;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.profile-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.profile-section p {
+  margin: 10px 0;
+  color: #666;
+  line-height: 1.6;
+}
+
+.profile-section a {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+.profile-section a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .profile-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .form-actions button {
+    width: 100%;
+  }
+}
+

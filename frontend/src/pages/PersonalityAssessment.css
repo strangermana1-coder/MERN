@@ -1,0 +1,301 @@
+.assessment-container {
+  padding: 40px 20px;
+  min-height: calc(100vh - 200px);
+}
+
+.assessment-card {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.assessment-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.assessment-header h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.assessment-description {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4CAF50 0%, #45a049 100%);
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.question-section {
+  margin-bottom: 30px;
+}
+
+.question-text {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.option-item {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  background: white;
+}
+
+.option-item:hover {
+  border-color: #4CAF50;
+  background: #f5f5f5;
+}
+
+.option-item.selected {
+  border-color: #4CAF50;
+  background: #e8f5e9;
+}
+
+.option-item input[type="radio"] {
+  margin-right: 15px;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.option-label {
+  flex: 1;
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+}
+
+.assessment-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.assessment-note {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-top: 20px;
+  font-style: italic;
+}
+
+/* Cultural Fit Report Styles */
+.assessment-success {
+  text-align: center;
+  color: #4CAF50;
+  font-size: 18px;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+.cultural-fit-report {
+  margin-top: 30px;
+}
+
+.cultural-fit-report h3 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.overall-score {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 12px;
+}
+
+.overall-score h4 {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.score-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.score-value {
+  font-size: 36px;
+  font-weight: bold;
+  color: white;
+}
+
+.score-description {
+  color: #666;
+  font-size: 16px;
+}
+
+.culture-breakdown {
+  margin-bottom: 40px;
+}
+
+.culture-breakdown h4 {
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.culture-scores {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.culture-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.culture-name {
+  min-width: 180px;
+  font-weight: 500;
+  color: #333;
+}
+
+.score-bar {
+  flex: 1;
+  height: 25px;
+  background: #f0f0f0;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.score-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4CAF50 0%, #45a049 100%);
+  border-radius: 12px;
+  transition: width 0.5s ease;
+}
+
+.culture-score {
+  min-width: 50px;
+  text-align: right;
+  font-weight: bold;
+  color: #4CAF50;
+  font-size: 16px;
+}
+
+.traits-summary {
+  margin-bottom: 30px;
+  padding: 25px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.traits-summary h4 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.traits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.trait-item {
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  background: white;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+}
+
+.trait-label {
+  font-size: 12px;
+  color: #666;
+  text-transform: capitalize;
+  margin-bottom: 5px;
+}
+
+.trait-value {
+  font-weight: 500;
+  color: #333;
+  text-transform: capitalize;
+}
+
+.assessment-actions {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.btn-large {
+  padding: 15px 40px;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .question-text {
+    font-size: 20px;
+  }
+  
+  .option-item {
+    padding: 12px 15px;
+  }
+  
+  .culture-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .culture-name {
+    min-width: auto;
+  }
+  
+  .score-bar {
+    width: 100%;
+  }
+  
+  .traits-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
